@@ -1,0 +1,3 @@
+[submodule "Code/simulation/attitude_control_reaction_wheels"]
+	path = Code/simulation/attitude_control_reaction_wheels
+	url = https://github.com/brunopinto900/attitude_control_reaction_wheels.git
